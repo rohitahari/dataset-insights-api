@@ -1,4 +1,4 @@
-Dataset Insights API
+# Dataset Insights API
 
 API service for exploring and analyzing datasets.
 
@@ -6,7 +6,7 @@ Users can upload CSV files and access analytics such as summary statistics, corr
 
 ---
 
-Features
+## Features
 
 Upload CSV datasets
 
@@ -22,7 +22,7 @@ Retrieve top values in columns
 
 ---
 
-Tech Stack
+## Tech Stack
 
 Python
 
@@ -34,7 +34,7 @@ Uvicorn
 
 ---
 
-Run the API
+## Run the API
 
 pip install -r requirements.txt
 
@@ -42,7 +42,7 @@ uvicorn main:app --reload
 
 ---
 
-Endpoints
+#  Endpoints
 
 POST /upload
 
